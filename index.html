@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFlow Creator Registration</title>
+</head>
+
+<body>
+    <header>
+        <h1>CineFlow Creator Registration</h1>
+    </header>
+    
+    <main>
+        <section id="promo">
+            <h2>Welcome video</h2>
+            <video controls width="540" height="260" poster="Why join cineflow.jpg">
+                <source src="Welcome to cineflow.mp4" type="video/mp4">
+                <source src="Welcome to cineflow.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+
+            <br><br>
+
+            <audio controls>
+                <source src="cineflow-account/assets/cineflow_welcome.mp3" type="audio/mpeg mp3">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <hr>
+
+        <section id="registration">
+            <h2>Register as a Creator</h2>
+            <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+                
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" pattern="[A-Za-z0-9]+" title="Only alphanumeric characters allowed" required><br><br>
+
+                <label for="email">Email Address: </label>
+                <input type="email" id="email" name="email" placeholder="johndoe@example.com" required><br><br>
+
+                <label for="Date">Date of Birth:</label>
+                <input type="date" id="Date" name="Date" required><br><br>
+
+                <label for="uploads">Expected Weekly Uploads:</label>
+                <input type="number" id="uploads" name="uploads" min="1" max="20"><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" minlength="8" required><br><br>
+
+                <label for="profile_picture">Profile Picture:</label>
+                <input type="file" id="profile_picture" name="profile_picture" accept=".jpg, .png" required><br><br>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <br>
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select><br><br>
+                    
+                    <label for="about_you">Your story:</label><br>
+                    <textarea id="about_you" name="about_you" rows="4" cols="40"></textarea><br><br>
+                    
+                    <label for="Nationality">Nationality:</label>
+                    <input type="text" id="Nationality" name="Nationality">
+                </fieldset>
+                
+                <br>
+
+                <div class="form-actions">
+                    <button type="submit">Register Account</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
+
+```
